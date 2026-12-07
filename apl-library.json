@@ -1,0 +1,20 @@
+{
+  "name": "diff2commit",
+  "package": "diff2commit",
+  "version": "1.0.0",
+  "title": "مكتبة diff2commit — مكتبة diff2commit للغة APL للغة APL",
+  "description": "مكتبة diff2commit للغة APL. كلمات عربية للغة APL تلف حزمة diff2commit.",
+  "entry": "diff2commit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "diff2commit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "diff2commit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-diff2commit"
+}
