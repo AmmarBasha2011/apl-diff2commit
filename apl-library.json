@@ -3,7 +3,7 @@
  "package": "diff2commit",
  "version": "1.0.0",
  "title": "مكتبة diff2commit للغة APL",
- "description": "مكتبة diff2commit للغة APL. كلمات عربية للغة APL تلف حزمة diff2commit.",
+ "description": "توليد رسائل commit من الفروق المرحّلة بأسماء عربية: قراءة الإعدادات ومسارها.",
  "entry": "diff2commit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
