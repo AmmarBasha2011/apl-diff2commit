@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة diff2commit للغة APL
 
 مكتبة diff2commit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diff2commit`.
